@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал о путешествиях — Туристический портал</title>
+    <link rel="stylesheet" href="structure.css">
+    <link rel="stylesheet" href="typography.css">
+    <link rel="stylesheet" href="images.css">
+    <link rel="stylesheet" href="lists.css">
+</head>
+<body>
+
+    <div class="hero-header">
+        <header class="main-header">
+            <div class="tabs">
+                <button class="tab-btn active" data-target="page-home">Главная</button>
+            </div>
+        </header>
+    </div>
+
+    <div class="container">
+        <aside class="sidebar-left">
+            <div class="paper-leaf"></div>
+            <div class="sidebar-header-icons">
+                <button class="icon-btn" data-cabinet="profile">⚙️</button>
+                <button class="icon-btn" data-cabinet="gallery">🖼️</button>
+                <button class="icon-btn" data-cabinet="messages">💬</button>
+                <button class="icon-btn" data-cabinet="calendar">📅</button>
+            </div>
+            <nav class="side-menu">
+                <a href="#" class="menu-item" data-target="page-home"><span class="icon">🏠</span> Главная</a>
+                <a href="#" class="menu-item" data-target="page-help"><span class="icon">❓</span> Помощь</a>
+                <a href="#" class="menu-item" data-target="page-reviews"><span class="icon">💬</span> Отзывы</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <section id="page-home" class="page-section active-page">
+                <div class="title-with-search">
+                    <h1>Откройте дверь в мир приключений!</h1>
+                    <div class="search-box">
+                        <input type="text" placeholder="Поиск...">
+                        <button class="search-btn">🔍</button>
+                    </div>
+                </div>
+                <p class="intro-text">Мечтаете о незабываемых путешествиях, которые останутся в памяти на всю жизнь? Наш сайт — ваш надёжный проводник.</p>
+                
+                <h2>Почему стоит планировать путешествие с нами?</h2>
+                <ul class="features-list">
+                    <li><strong>Вдохновляющие идеи для отпуска.</strong> Мы предлагаем подборки маршрутов на любой вкус: от Крыма до Камчатки.</li>
+                    <li><strong>Практические советы.</strong> Узнайте всё о визовых требованиях, особенностях местной кухни и лайфхаках.</li>
+                    <li><strong>Удобный поиск и бронирование.</strong> Используйте наш сервис для поиска авиабилетов и отелей.</li>
+                    <li><strong>Подробные путеводители.</strong> Изучите детальные обзоры городов, скрытые жемчужины и рестораны.</li>
+                </ul>
+
+                <h3>Что вы найдёте на нашем сайте?</h3>
+                <ul class="features-list">
+                    <li><strong>Раздел «Туры месяца»</strong> — выбирайте идеальный тур для путешествия в данном месяце.</li>
+                    <li><strong>Раздел «Скидки до 50%»</strong> — горящие туры на любой вкус и кошелёк!</li>
+                    <li><strong>Направления</strong> — найдете наиболее популярные направления в один клик.</li>
+                </ul>
+
+                <div class="categories-grid">
+                    <div class="category-card" data-category="hotels">
+                        <div class="category-icon">🏨</div>
+                        <h3>Отели</h3>
+                    </div>
+                    <div class="category-card" data-category="cities">
+                        <div class="category-icon">🏙️</div>
+                        <h3>Города</h3>
+                    </div>
+                    <div class="category-card" data-category="countries">
+                        <div class="category-icon">🌍</div>
+                        <h3>Страны</h3>
+                    </div>
+                    <div class="category-card" data-category="ideas">
+                        <div class="category-icon">💡</div>
+                        <h3>Идеи для отпуска</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-tours" class="page-section">
+                <div class="content-with-sidebar">
+                    <div class="main-content-area">
+                        <h2>Наши туры</h2>
+                        <div class="tours-grid">
+                            <!-- Tour cards will be rendered here by JavaScript -->
+                        </div>
+                    </div>
+                    <aside class="sidebar-right">
+                        <nav class="filter-menu">
+                            <a href="#" data-category-filter="month" data-target="page-tours">Туры месяца</a>
+                            <a href="#" data-target="page-tours">Идеи для отпуска</a>
+                            
+                            <div class="filter-select">
+                                <label>Направления</label>
+                                <select id="type-filter">
+                                    <option value="all">Все</option>
+                                    <option value="russia">Россия</option>
+                                    <option value="asia">Азия</option>
+                                    <option value="europe">Европа</option>
+                                </select>
+                            </div>
+
+                            <a href="#" data-target="page-tours">Города</a>
+                            <a href="#" data-target="page-tours">Страны</a>
+                            <a href="#" data-target="page-tours">Отели</a>
+                        </nav>
+                    </aside>
+                </div>
+            </section>
+
+            <section id="page-reviews" class="page-section">
+                <h2>Отзывы наших клиентов</h2>
+                <div class="review-card">
+                    <h3>Отличное путешествие!</h3>
+                    <p>Мы прекрасно провели время в Азии благодаря вашим рекомендациям. Всё было организовано на высшем уровне!</p>
+                    <p>— Анна К.</p>
+                </div>
+                <div class="review-card">
+                    <h3>Незабываемые выходные</h3>
+                    <p>Тур на выходные в Карелию превзошел все ожидания. Природа, сервис, впечатления — всё на высоте!</p>
+                    <p>— Иван П.</p>
+                </div>
+            </section>
+
+            <section id="page-help" class="page-section">
+                <h2>Часто задаваемые вопросы (FAQ)</h2>
+                <div class="faq-item">
+                    <h3>Как забронировать тур?</h3>
+                    <p>Для бронирования тура выберите интересующее вас направление и даты, затем свяжитесь с нашим менеджером.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Какие способы оплаты доступны?</h3>
+                    <p>Мы принимаем оплату банковскими картами, а также через электронные платежные системы.</p>
+                </div>
+            </section>
+
+            <section id="page-cities" class="page-section">
+                <h2>Популярные города</h2>
+                <div class="cities-grid">
+                    <div class="city-card">
+                        <h3>Москва</h3>
+                        <p>Столица России с богатой историей и культурой.</p>
+                    </div>
+                    <div class="city-card">
+                        <h3>Санкт-Петербург</h3>
+                        <p>Северная Венеция с прекрасной архитектурой.</p>
+                    </div>
+                    <div class="city-card">
+                        <h3>Сочи</h3>
+                        <p>Курортный город на Черном море.</p>
+                    </div>
+                    <div class="city-card">
+                        <h3>Казань</h3>
+                        <p>Город с уникальным сочетанием культур.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-countries" class="page-section">
+                <h2>Страны для путешествий</h2>
+                <div class="countries-grid">
+                    <div class="country-card">
+                        <h3>Россия</h3>
+                        <p>Бескрайние просторы и разнообразие природы.</p>
+                    </div>
+                    <div class="country-card">
+                        <h3>Таиланд</h3>
+                        <p>Экзотика, пляжи и древняя культура.</p>
+                    </div>
+                    <div class="country-card">
+                        <h3>Франция</h3>
+                        <p>Романтика, вино и искусство.</p>
+                    </div>
+                    <div class="country-card">
+                        <h3>Италия</h3>
+                        <p>История, кухня и прекрасная архитектура.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="page-hotels" class="page-section">
+                <h2>Рекомендуемые отели</h2>
+                <div class="hotels-grid">
+                    <div class="hotel-card">
+                        <h3>Гранд Отель Москва</h3>
+                        <p>⭐⭐⭐⭐⭐ Люкс отель в центре столицы.</p>
+                        <div class="price">от 15,000 ₽/ночь</div>
+                    </div>
+                    <div class="hotel-card">
+                        <h3>Астория Петербург</h3>
+                        <p>⭐⭐⭐⭐⭐ Исторический отель с видом на Неву.</p>
+                        <div class="price">от 12,000 ₽/ночь</div>
+                    </div>
+                    <div class="hotel-card">
+                        <h3>Сочи Парк Отель</h3>
+                        <p>⭐⭐⭐⭐ Современный отель у моря.</p>
+                        <div class="price">от 8,000 ₽/ночь</div>
+                    </div>
+                    <div class="hotel-card">
+                        <h3>Казань Палас</h3>
+                        <p>⭐⭐⭐⭐ Комфортный отель в центре Казани.</p>
+                        <div class="price">от 6,000 ₽/ночь</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Секции Личного Кабинета -->
+            <section id="cabinet-profile" class="cabinet-section">
+                <h2>Настройки профиля</h2>
+                <div class="cabinet-content">
+                    <div class="profile-field">
+                        <label>Имя пользователя</label>
+                        <input type="text" value="Иван Путешественник">
+                    </div>
+                    <div class="profile-field">
+                        <label>Email</label>
+                        <input type="email" value="ivan@travel.ru">
+                    </div>
+                    <div class="profile-field">
+                        <label>Телефон</label>
+                        <input type="tel" value="+7 (999) 123-45-67">
+                    </div>
+                    <div class="profile-field">
+                        <label>Язык интерфейса</label>
+                        <select>
+                            <option>Русский</option>
+                            <option>English</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cabinet-gallery" class="cabinet-section">
+                <h2>Галерея путешествий</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🏔️</div>
+                        <p>Горы Алтая</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🌊</div>
+                        <p>Черноморское побережье</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🏛️</div>
+                        <p>Древний Рим</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🌴</div>
+                        <p>Тропический рай</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🏯</div>
+                        <p>Храмы Японии</p>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-placeholder">🏜️</div>
+                        <p>Пустыня Сахара</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cabinet-messages" class="cabinet-section">
+                <h2>Сообщения</h2>
+                <div class="messages-list">
+                    <div class="message-item">
+                        <div class="message-avatar">👤</div>
+                        <div class="message-text">
+                            <strong>Турагентство "Вояж"</strong>
+                            <p>Ваш тур в Таиланд подтверждён! Вылет 15 июня.</p>
+                        </div>
+                    </div>
+                    <div class="message-item">
+                        <div class="message-avatar">👤</div>
+                        <div class="message-text">
+                            <strong>Служба поддержки</strong>
+                            <p>Здравствуйте! Чем мы можем помочь вам сегодня?</p>
+                        </div>
+                    </div>
+                    <div class="message-item">
+                        <div class="message-avatar">👤</div>
+                        <div class="message-text">
+                            <strong>Отель "Сочи Парк"</strong>
+                            <p>Благодарим за бронирование! Ждём вас с 20 июля.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="cabinet-calendar" class="cabinet-section">
+                <h2>Календарь путешествий</h2>
+                <div class="calendar-events">
+                    <div class="event-card">
+                        <div class="event-date">15-25 июня</div>
+                        <div class="event-desc">🌴 Отдых в Таиланде</div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">20-27 июля</div>
+                        <div class="event-desc">🏖️ Сочи, пляжный отдых</div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">10-20 августа</div>
+                        <div class="event-desc">🏔️ Поход на Алтай</div>
+                    </div>
+                    <div class="event-card">
+                        <div class="event-date">5-12 сентября</div>
+                        <div class="event-desc">🏛️ Экскурсия по Золотому кольцу</div>
+                    </div>
+                </div>
+            </section>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
